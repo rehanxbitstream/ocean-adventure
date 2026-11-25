@@ -711,3 +711,4 @@ function loop(now){if(state!=="playing")return;let dt=Math.min((now-last)/1000,.
 bg.onload=draw;draw();
 
 window.addEventListener("pagehide",clearInputs);
+
